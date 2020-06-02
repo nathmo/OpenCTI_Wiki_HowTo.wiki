@@ -28,17 +28,17 @@ In yellow is the account settings : allow you to logout or set information and s
 #### 4.1) How to manually add knownledge
 lets say you want to add a new  malware to OpenCTI.
 to do so : click on the related menu of the main navigation bar (Threats for this example)
-{F799}
+![](https://github.com/nathmo/OpenCTI_Wiki_HowTo/blob/master/2.PNG?raw=true)
 Then click on the related submenu on the contextual submenu bar (Malware)
-{F801}
+![](https://github.com/nathmo/OpenCTI_Wiki_HowTo/blob/master/3.PNG?raw=true)
 you may have noticed a red + button on the bottom right corner of the page. If you click on it a menu on the right appear
-{F803}
+![](https://github.com/nathmo/OpenCTI_Wiki_HowTo/blob/master/4.PNG?raw=true)
 in this menu named "Create a malware" you can set the new of your new malware, a description about what it is the phase of the killchain at which it operate and the author of the malware (an entitity not a threats actor (its okay if you dont know who made the malware, just stick to the fact)) when youre done click on create.
-{F805}
+![](https://github.com/nathmo/OpenCTI_Wiki_HowTo/blob/master/5.PNG?raw=true)
 Now the malware you added should be on the list. you can click on it (Nottice that the contextual submenu bar changed again)
-{F807}
+![](https://github.com/nathmo/OpenCTI_Wiki_HowTo/blob/master/6.PNG?raw=true)
 you land on the overview where you see the report that mentionned the entitys, some note that you may wanna add, and general information.
-{F809}
+![](https://github.com/nathmo/OpenCTI_Wiki_HowTo/blob/master/7.PNG?raw=true)
 In Orange : The plus button is now an edit button if you need to correct data entered previously
 in green : The contextual menu bar
 * Overview -> (explanned two line before)
@@ -48,7 +48,7 @@ in green : The contextual menu bar
 * allow you to upload file related to the malware (dump of memory, screenshot, exe, word document about it)
 * History -> Show you the lasted modification on the file
 Knowledge sub menu :
-{F811}
+![](https://github.com/nathmo/OpenCTI_Wiki_HowTo/blob/master/8.PNG?raw=true)
 This menu let you choose the categorie to which the knowledge belong and the one that exist
 if you click on red plus there you can add new knowledge. you have a list with the recent entities and if the one youre looking for is not in it you can search it using the search bar on top
  once you clicked on the entity youre interested in, you can set the relationship (that match the direction of the arrow)
@@ -59,14 +59,14 @@ The methodology behind this example is the same if you want to add an APT, an or
 #### 4.2) How to import a report and extract the knowledge from it
 OpenCTI is able to detect keyword of APT, malware, IOC, organisation, and other related word in report then you can add the relationship between them to  extract knowledge
 ## 5) How does OpenCTI work
-{F815}
+![](https://github.com/nathmo/OpenCTI_Wiki_HowTo/blob/master/architecture.png)
 Shiny isnt it ?
 here is a quick explanation about the buzzword on the schema :
 * React : It's  a javascript framwork to make web interface (the website looks good because of it)
-* GraphQL : A way of requesting data "Give me every Malware that contains the Letters FU and where discovered in 2017"
-* Grakn : a database, (think an excel sheet where the data are stored except its not an excel sheet
-* Elasticsearch : You have data great. but you want to know where they are exactly. elastic keep a phonebook of the data to retrieve them easily
-* Redis : Dont know dont care
+* GraphQL : A way of requesting data "Give me every Malware that contains the Letters "FU" and where discovered in 2017"
+* Grakn : a database, (think an excel sheet where the data are stored except its not an excel sheet)
+* Elasticsearch : You have data great. but you want to know where they are exactly. elastic keep a phonebook of the data to retrieve them easily. its called an index
+* Redis : this is a database in the same sense as grakn but it only keep temporary data (kind of like RAM)
 * RabbitMQ : this is like an internal mail system such that stuff from outside can come in (shiny report from MITRE)
 * Python : This is a programmation language. connectors are plugins made by other people to add functionallity (like fetching the MITRE report automatically)
 OpenCT
