@@ -3,7 +3,7 @@ https://opencti-platform.github.io/docs/getting-started/introduction
 ## 1) What is OpenCTI
 Opencti is a tool that can be used to store and link knowledge in the CTI field.
 in layman's terms, its a virtual board like the following one where you can link information about cyber related stuff
-{F813}
+![](https://github.com/nathmo/OpenCTI_Wiki_HowTo/blob/master/898cac5034e864b37ab74c2d2eebedd2.jpg?raw=true)
 ## 2) Vocabulary
 Here is the Definition for a few terms and abbreviation :
 (add the one you didnt knew and dont hesitate to complete this page)
@@ -11,7 +11,7 @@ Here is the Definition for a few terms and abbreviation :
 to connect to the platfom you need to use a modern web browser (google chrome work well)
 ## 4) How to interact with the platform
 once youre logged into the platform you shoudl see something like this
-{F797}
+![](https://github.com/nathmo/OpenCTI_Wiki_HowTo/blob/master/1.PNG?raw=true)
 In red : The main navigation bar you can expand it using the arrow located in the bottom of the bar.
 This navigation bar allow you to select different menu (from top to bottom):
 * Dashboard -> this is what you see on this picture. its a summary of the ammount of data in the system
